@@ -13,9 +13,9 @@ This repository contains my LeetCode practice solutions, organized by problem nu
 ## Current Progress
 
 <!-- START_DYNAMIC_STATS -->
-- **Solved Problems:** 74
-- **Languages:** C++: 64, SQL: 10
-- **Last Updated:** 2026-11-22 12:59 UTC
+- **Solved Problems:** 75
+- **Languages:** C++: 65, SQL: 10
+- **Last Updated:** 2026-12-01 14:37 UTC
 <!-- END_DYNAMIC_STATS -->
 
 ## How to Use
@@ -95,6 +95,7 @@ This repository contains my LeetCode practice solutions, organized by problem nu
 | 2567 | [Minimum Score By Changing Two Elements](2567-minimum-score-by-changing-two-elements/README.md) | C++ |
 | 2778 | [Sum Of Squares Of Special Elements](2778-sum-of-squares-of-special-elements/README.md) | C++ |
 | 3105 | [Longest Strictly Increasing Or Strictly Decreasing Subarray](3105-longest-strictly-increasing-or-strictly-decreasing-subarray/README.md) | C++ |
+| 3360 | [Stone Removal Game](3360-stone-removal-game/README.md) | C++ |
 | 3364 | [Minimum Positive Sum Subarray](3364-minimum-positive-sum-subarray/README.md) | C++ |
 | 3498 | [Reverse Degree Of A String](3498-reverse-degree-of-a-string/README.md) | C++ |
 | 3550 | [Smallest Index With Digit Sum Equal To Index](3550-smallest-index-with-digit-sum-equal-to-index/README.md) | C++ |
