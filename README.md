@@ -13,9 +13,9 @@ This repository contains my LeetCode practice solutions, organized by problem nu
 ## Current Progress
 
 <!-- START_DYNAMIC_STATS -->
-- **Solved Problems:** 75
-- **Languages:** C++: 65, SQL: 10
-- **Last Updated:** 2026-12-01 14:37 UTC
+- **Solved Problems:** 76
+- **Languages:** C++: 66, SQL: 10
+- **Last Updated:** 2026-12-15 14:27 UTC
 <!-- END_DYNAMIC_STATS -->
 
 ## How to Use
@@ -89,6 +89,7 @@ This repository contains my LeetCode practice solutions, organized by problem nu
 | 1527 | [Patients With A Condition](1527-patients-with-a-condition/README.md) | SQL |
 | 1633 | [Percentage Of Users Attended A Contest](1633-percentage-of-users-attended-a-contest/README.md) | SQL |
 | 1732 | [Find The Highest Altitude](1732-find-the-highest-altitude/README.md) | C++ |
+| 1844 | [Replace All Digits With Characters](1844-replace-all-digits-with-characters/README.md) | C++ |
 | 1979 | [Find Greatest Common Divisor Of Array](1979-find-greatest-common-divisor-of-array/README.md) | C++ |
 | 2089 | [Find Target Indices After Sorting Array](2089-find-target-indices-after-sorting-array/README.md) | C++ |
 | 2124 | [Check If All As Appears Before All Bs](2124-check-if-all-as-appears-before-all-bs/README.md) | C++ |
