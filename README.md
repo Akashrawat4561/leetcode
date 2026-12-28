@@ -13,9 +13,9 @@ This repository contains my LeetCode practice solutions, organized by problem nu
 ## Current Progress
 
 <!-- START_DYNAMIC_STATS -->
-- **Solved Problems:** 77
-- **Languages:** C++: 67, SQL: 10
-- **Last Updated:** 2026-12-19 14:27 UTC
+- **Solved Problems:** 78
+- **Languages:** C++: 68, SQL: 10
+- **Last Updated:** 2026-12-28 07:12 UTC
 <!-- END_DYNAMIC_STATS -->
 
 ## How to Use
@@ -106,6 +106,7 @@ This repository contains my LeetCode practice solutions, organized by problem nu
 | 3718 | [Smallest Missing Multiple Of K](3718-smallest-missing-multiple-of-k/README.md) | C++ |
 | 3736 | [Minimum Moves To Equal Array Elements Iii](3736-minimum-moves-to-equal-array-elements-iii/README.md) | C++ |
 | 3754 | [Concatenate Non Zero Digits And Multiply By Sum I](3754-concatenate-non-zero-digits-and-multiply-by-sum-i/README.md) | C++ |
+| 3842 | [Toggle Light Bulbs](3842-toggle-light-bulbs/README.md) | C++ |
 <!-- END_DYNAMIC_TABLE -->
 
 ## Notes
