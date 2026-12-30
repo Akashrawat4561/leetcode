@@ -13,9 +13,9 @@ This repository contains my LeetCode practice solutions, organized by problem nu
 ## Current Progress
 
 <!-- START_DYNAMIC_STATS -->
-- **Solved Problems:** 78
-- **Languages:** C++: 68, SQL: 10
-- **Last Updated:** 2026-12-28 07:12 UTC
+- **Solved Problems:** 79
+- **Languages:** C++: 69, SQL: 10
+- **Last Updated:** 2026-12-30 14:39 UTC
 <!-- END_DYNAMIC_STATS -->
 
 ## How to Use
@@ -107,6 +107,7 @@ This repository contains my LeetCode practice solutions, organized by problem nu
 | 3736 | [Minimum Moves To Equal Array Elements Iii](3736-minimum-moves-to-equal-array-elements-iii/README.md) | C++ |
 | 3754 | [Concatenate Non Zero Digits And Multiply By Sum I](3754-concatenate-non-zero-digits-and-multiply-by-sum-i/README.md) | C++ |
 | 3842 | [Toggle Light Bulbs](3842-toggle-light-bulbs/README.md) | C++ |
+| 3894 | [Traffic Signal Color](3894-traffic-signal-color/README.md) | C++ |
 <!-- END_DYNAMIC_TABLE -->
 
 ## Notes
